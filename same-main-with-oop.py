@@ -186,7 +186,7 @@ def menu():
             print("---- Exit ----")
             break
         else:
-            print("\nInvalid input........")
+            print("\nInvalid input.......")
 
 
 if __name__ == "__main__":
